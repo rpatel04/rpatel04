@@ -1,27 +1,36 @@
-# About Me:
-**I’m currently working on:** Computational modeling of RNA, proteins, and biomolecular interactions using molecular dynamics, Markov State Model (MSM), enhanced sampling, and free-energy calculations.<br> **I’m looking to collaborate on:** AI/ML-driven drug discovery, computational chemistry, molecular modeling, and physics-based simulations.<br> **I’m looking for help with:** Building AI agents for molecular discovery, integrating machine learning with molecular simulations, and developing predictive models for drug design.<br> **I’m currently learning:** Machine learning, deep learning, cheminformatics, RDKit, LangChain/LangGraph, and agentic AI for drug discovery.<br> **Ask me about:** Molecular dynamics (AMBER, GROMACS, OpenMM), Markov State Model (MSM), enhanced sampling, free-energy calculations, RNA–protein interactions, Python, and HPC.<br> **Fun fact:** I love exploring how atomic-level molecular motions can reveal biological mechanisms, conformational Dynamics and inspire new approaches to drug discovery!
+<img src="banner.png" alt="Rutika Patel, Ph.D. Computational biochemist at New York University" width="100%">
 
+### Hi, I'm Rutika 👋
 
-## 🌐 Socials:
-[![Bluesky](https://img.shields.io/badge/bluesky-0285FF?style=for-the-badge&logo=bluesky&logoColor=%23FFFFFF)](https://bsky.app/profile/rutika90.bsky.social) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/rutika-patel-1a5b5133/) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/rutika90) 
+I'm a postdoctoral associate in the Department of Chemistry at New York University. I use molecular dynamics simulations, together with NMR experiments, to study how RNA and proteins move and how chemical modifications change what they do. I earned my Ph.D. at the City University of New York, where I studied the nucleosome with Prof. Sharon M. Loverde.
 
-# 💻 Tech Stack:
-![Fortran](https://img.shields.io/badge/Fortran-%23734F96.svg?style=for-the-badge&logo=fortran&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Perl](https://img.shields.io/badge/perl-%2339457E.svg?style=for-the-badge&logo=perl&logoColor=white) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white) ![R](https://img.shields.io/badge/r-%23276DC3.svg?style=for-the-badge&logo=r&logoColor=white) ![LaTeX](https://img.shields.io/badge/latex-%23008080.svg?style=for-the-badge&logo=latex&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white) ![nVIDIA](https://img.shields.io/badge/cuda-000000.svg?style=for-the-badge&logo=nVIDIA&logoColor=green) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Adobe Creative Cloud](https://img.shields.io/badge/Adobe%20Creative%20Cloud-DA1F26.svg?style=for-the-badge&logo=Adobe%20Creative%20Cloud&logoColor=white) ![Adobe Illustrator](https://img.shields.io/badge/adobe%20illustrator-%23FF9A00.svg?style=for-the-badge&logo=adobe%20illustrator&logoColor=white) ![Affinity Designer](https://img.shields.io/badge/affinity%20desginer-%231B72BE.svg?style=for-the-badge&logo=affinity-designer&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Gimp](https://img.shields.io/badge/Gimp-657D8B?style=for-the-badge&logo=gimp&logoColor=FFFFFF) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=rpatel04&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=rpatel04&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=rpatel04&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+**[Website](https://rutikapatel.com)** · **[Google Scholar](https://scholar.google.com/citations?user=inmsz2QAAAAJ)** · **[ORCID](https://orcid.org/0009-0008-0177-0062)** · **[LinkedIn](https://www.linkedin.com/in/rutika-patel-1a5b5133/)** · **[Bluesky](https://bsky.app/profile/rutika90.bsky.social)** · **[X](https://x.com/rutika90)** · **[Email](mailto:rutikapatel.research@gmail.com)**
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=rpatel04&theme=city_lights&no-frame=false&no-bg=false&margin-w=4)
+- 🔬 **Working on:** simulations of RNA, proteins and their interactions, using Markov state models, enhanced sampling and free-energy calculations
+- 🌱 **Learning:** deep learning, cheminformatics, and agentic AI for drug discovery with LangChain and LangGraph
+- 🤝 **Open to collaborating on:** AI-driven drug discovery, computational chemistry and molecular modeling
+- 💬 **Ask me about:** AMBER, GROMACS, OpenMM, Markov state models, RNA-protein interactions, Python and HPC
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+### Code
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=rpatel04&limit=5&theme=dark&combine_all_yearly_contributions=true)
+- **[Markov_State_Histone_NCP](https://github.com/rpatel04/Markov_State_Histone_NCP)**: Markov state models of normal and acetylated histone H2B tails, built with PyEMMA
+- **[H2B_Histone_NCP](https://github.com/rpatel04/H2B_Histone_NCP)**: Analysis of H2B tail simulations: contact maps, PCA, secondary structure, and movies
+- **[H2A.Z_Variant_Analysis](https://github.com/rpatel04/H2A.Z_Variant_Analysis)**: How the histone variant H2A.Z changes tail motion and DNA contacts
+- **[RDKit_PySCF_QM_calculation](https://github.com/rpatel04/RDKit_PySCF_QM_calculation)**: DFT energies and HOMO-LUMO gaps for stacked aromatic rings
+- **[RDKit](https://github.com/rpatel04/RDKit)**: Generating benzene conformers with RDKit
 
----
-[![](https://komarev.com/ghpvc/?username=rpatel04&icon=0&color=0)](https://visitcount.itsvg.in)
+### Recent papers
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+- **DNA sequence and histone variant H2A.Z jointly govern nucleosome unwrapping pathways.** *J. Phys. Chem. B*, 2026. [Read](https://doi.org/10.1021/acs.jpcb.6c04928)
+- **H2A.Z facilitates Sox2-nucleosome interaction by promoting DNA and histone H3 tail mobility.** *Nucleic Acids Research*, 2026. [Read](https://doi.org/10.1093/nar/gkag371)
+- **Mapping allosteric communication in the nucleosome with conditional activity.** *J. Chem. Inf. Model.*, 2026. [Read](https://doi.org/10.1021/acs.jcim.6c00317) · [Code](https://github.com/CUNY-CSI-Loverde-Laboratory/conditional_activity)
+- **Unveiling the conformational dynamics of the histone tails using Markov state modeling.** *J. Chem. Theory Comput.*, 2025. [Read](https://doi.org/10.1021/acs.jctc.5c00196)
+
+[See all 11 publications](https://rutikapatel.com/#publications)
+
+### Tools
+
+**Simulation:** AMBER · GROMACS · NAMD · OpenMM · PLUMED · Martini · SIRAH<br>
+**Analysis:** MDAnalysis · PyEMMA · MDTraj · cpptraj · VMD · PyMOL<br>
+**Chemistry and drug design:** RDKit · PySCF · Schrödinger · MOE · AutoDock Vina · Boltz-2<br>
+**Programming and machine learning:** Python · Bash · R · C++ · Fortran · PyTorch · TensorFlow · scikit-learn · Git
